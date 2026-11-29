@@ -1,0 +1,6 @@
+{
+  "name": "VaultAI2.0",
+  "description": "Minimalist directory of 1,000 free-to-use AI websites and open labs with direct site previews, goal matcher, and side-by-side comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
