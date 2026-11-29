@@ -1,44 +1,49 @@
-Run Locally
+# AIVault – AI Resource Catalog
 
-Prerequisites: Node.js
+AIVault is an AI-powered resource catalog built with Google AI Studio and Gemini. It provides a centralized way to explore, organize, and discover AI tools and resources.
 
-Clone the repository:
+## Run Locally
 
-git clone <repository-url>
-cd <project-folder>
+**Prerequisites:** Node.js
 
-Install dependencies:
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd <project-folder>
+   ```
 
-npm install
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-Configure your Gemini API key by creating a .env.local file in the project root:
+3. Configure your Gemini API key by creating a `.env.local` file in the project root:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key
+   ```
 
-GEMINI_API_KEY=your_gemini_api_key
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-Start the development server:
+5. Open the local URL displayed in your terminal.
 
-npm run dev
+## Tech Stack
 
-Open the local URL displayed in your terminal.
+- Google AI Studio
+- Google Gemini API
+- Node.js
+- npm
 
-Tech Stack
-
-Google AI Studio
-
-Google Gemini API
-
-Node.js
-
-npm
-
-Configuration
+## Configuration
 
 A valid Gemini API key is required to enable AI functionality.
 
-Never commit your .env.local file or expose your API key publicly.
+Never commit your `.env.local` file or expose your API key publicly.
 
-Project Status
+## Project Status
 
-Completed initial version.
+**Completed initial version.** 
 
 AIVault is an evolving project, with future improvements and features planned as the catalog and AI ecosystem grow.
